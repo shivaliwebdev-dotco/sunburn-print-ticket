@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10091e" />
+  <title>SUNBURN — Festival Ticket Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Sunburn ticket studio home"><span class="brand-mark">S</span><span>SUNBURN<span class="brand-sub">TICKET STUDIO</span></span></a>
+    <span class="edition">GOA · 2026 EDITION</span>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="intro">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR NIGHT. YOUR PASS.</div>
+      <h1>Make it a night<br><span>to remember.</span></h1>
+      <p class="intro-copy">Personalise your festival pass, then print a keepsake-worthy ticket. Built for the music, made for the memories.</p>
+    </section>
+
+    <section class="studio-grid" aria-label="Ticket customisation and preview">
+      <aside class="control-panel">
+        <div class="panel-heading"><div><span class="step-label">01 / PERSONALISE</span><h2>Ticket details</h2></div><span class="edit-icon">✳</span></div>
+        <label for="guestName">Guest name</label>
+        <input id="guestName" type="text" maxlength="26" value="ALEX MORGAN" autocomplete="name" />
+        <div class="field-row">
+          <div class="field"><label for="ticketType">Pass category</label><select id="ticketType"><option value="Gold">Gold Pass</option><option value="Platinum" selected>Platinum Pass</option><option value="Silver">Silver Pass</option></select></div>
+          <div class="field"><label for="seatNumber">Seat / zone</label><input id="seatNumber" type="text" maxlength="10" value="P-014" /></div>
+        </div>
+        <label for="ticketCode">Ticket reference</label>
+        <input id="ticketCode" type="text" maxlength="16" value="SB26-8K4P21" />
+        <div class="price-display"><div><span class="muted-label">PASS VALUE</span><strong id="priceValue">₹1,800</strong></div><span class="price-note">18% GST included</span></div>
+        <div class="panel-actions"><button class="print-button" id="printBtn"><span>Print ticket</span><span aria-hidden="true">↗</span></button><button class="reset-button" id="resetBtn" type="button">Reset details</button></div>
+        <p class="print-hint"><span>ⓘ</span> For accurate sizing, print at 100% scale with margins set to none. Turn on background graphics.</p>
+      </aside>
+
+      <section class="preview-area">
+        <div class="preview-heading"><div><span class="step-label">02 / LIVE PREVIEW</span><h2>Your festival pass</h2></div><span class="preview-status"><span></span> READY TO PRINT</span></div>
+        <div class="ticket-wrap">
+          <article class="ticket" id="ticket">
+            <div class="ticket-main">
+              <div class="ticket-photo"></div>
+              <div class="ticket-main-content">
+                <div class="ticket-topline"><span class="ticket-logo">SUN<span> BURN</span></span><span class="pass-pill" id="mainPass">PLATINUM PASS</span></div>
+                <div class="event-title">ONE NIGHT.<br><em>ALL THE FEELS.</em></div>
+                <div class="event-meta"><span>19 DECEMBER 2026</span><i></i><span>GOA, INDIA</span></div>
+                <div class="ticket-bottom">
+                  <div class="guest-block"><span class="micro-label">ADMIT ONE · GUEST</span><strong id="mainGuest">ALEX MORGAN</strong></div>
+                  <div class="seat-block"><span class="micro-label">ZONE / SEAT</span><strong id="mainSeat">P-014</strong></div>
+                </div>
+              </div>
+              <div class="ticket-watermark">GOA 2026</div>
+              <div class="qr-placeholder" role="img" aria-label="Decorative QR code placeholder"><span></span></div>
+            </div>
+            <div class="perforation" aria-label="Perforated tear line"><span>TEAR HERE</span></div>
+            <aside class="ticket-stub">
+              <div class="stub-top"><span class="stub-brand">SUNBURN</span><span class="stub-year">26</span></div>
+              <div class="stub-event">GOA<br><strong>MUSIC NIGHT</strong></div>
+              <div class="stub-info"><span>GUEST</span><strong id="stubGuest">ALEX MORGAN</strong></div>
+              <div class="stub-info"><span>PASS</span><strong id="stubPass">PLATINUM</strong></div>
+              <div class="stub-code" id="stubCode">SB26-8K4P21</div>
+              <div class="barcode" role="img" aria-label="Decorative CSS barcode"><span></span></div>
+              <div class="stub-footer"><span>19.12.26</span><strong id="stubPrice">₹1,800</strong></div>
+            </aside>
+          </article>
+          <div class="preview-caption"><span>PRINT FORMAT</span><strong>180 × 80 MM</strong><span class="caption-divider"></span><span>ONE TICKET / PAGE</span></div>
+        </div>
+      </section>
+    </section>
+    <footer class="footer"><span>DESIGNED FOR THE DANCE FLOOR.</span><span>SUNBURN GOA © 2026</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
